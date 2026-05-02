@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+*.json
+!sample*.json
+*.pdf
+*.xlsx
+!JUMPFVPprofile.xlsx
+.idea/
+.vscode/
